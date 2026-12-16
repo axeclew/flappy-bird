@@ -4,7 +4,7 @@ https://github.com/user-attachments/assets/37939d3c-a45b-483c-b6b5-24f04cf4a94e
 
 
 A very small Flappy Bird clone that runs in your terminal with Python's
-`curses` module. No dependencies, no web browser.
+`curses` module.
 
 ## Run
 
