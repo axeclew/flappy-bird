@@ -6,7 +6,13 @@ A very small Flappy Bird clone that runs in your terminal with Python's
 ## Run
 
 ```sh
+cd ~/flappy-bird
+ls
 python3 flappy.py
+
+https://github.com/user-attachments/assets/7d039c5f-73e9-4e80-a4e5-f9874e507c06
+
+
 ```
 
 ## Controls
